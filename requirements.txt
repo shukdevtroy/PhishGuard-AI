@@ -1,0 +1,7 @@
+torch
+transformers
+unsloth
+accelerate
+bitsandbytes
+numpy
+requests
